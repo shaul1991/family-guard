@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/family-guard/registry.schema.json",
+  "title": "Family Guard App Trust Registry",
+  "type": "object",
+  "required": ["schemaVersion", "revision", "generatedAt", "apps", "sensitiveRules"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "revision": {
+      "type": "string"
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "apps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["packageName", "displayName", "tier", "category", "certSha256"],
+        "properties": {
+          "packageName": {
+            "type": "string",
+            "pattern": "^[a-zA-Z][a-zA-Z0-9_]*(\\.[a-zA-Z0-9_]+)+$"
+          },
+          "displayName": {
+            "type": "string"
+          },
+          "tier": {
+            "type": "string",
+            "enum": ["trusted", "caution", "blocked"]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "messenger",
+              "portal",
+              "banking",
+              "finance",
+              "government",
+              "shopping",
+              "transport",
+              "telephony",
+              "remote_control",
+              "utility",
+              "other"
+            ]
+          },
+          "certSha256": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^([0-9A-F]{2}:){31}[0-9A-F]{2}$"
+            }
+          },
+          "sourceDomain": {
+            "type": "string"
+          },
+          "riskTags": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "reason": {
+            "type": "string"
+          },
+          "verifiedAt": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sensitiveRules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "vendor", "packageNames", "matchKeywords", "action"],
+        "properties": {
+          "id": { "type": "string" },
+          "vendor": { "type": "string", "enum": ["all", "samsung", "google"] },
+          "packageNames": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "matchKeywords": {
+            "type": "array",
+            "items": { "type": "string" }
+          },
+          "action": {
+            "type": "string",
+            "enum": ["require_approval", "block_immediately"]
+          }
+        }
+      }
+    }
+  }
+}

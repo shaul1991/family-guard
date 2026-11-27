@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": "1.0.0",
+  "revision": "2026.11.27.1",
+  "generatedAt": "2026-11-27T18:03:19.234269+09:00",
+  "apps": [
+    {
+      "packageName": "com.automotive.test.youtube",
+      "displayName": "유튜브 (com.automotive.test.youtube)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "C1:8C:33:5D:D8:1F:33:36:72:7B:5D:1A:1F:69:F0:A2:D0:D8:F9:3A:42:6A:08:2A:56:58:0F:04:87:D7:5C:A5"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.coupang.mobile",
+      "displayName": "쿠팡 (com.coupang.mobile)",
+      "tier": "trusted",
+      "category": "shopping",
+      "certSha256": [
+        "B2:9F:DC:6C:3B:01:6D:55:2F:EB:E5:07:B8:8A:DD:89:53:16:30:5C:8B:2D:4F:23:F6:19:75:3B:1E:DE:74:E7"
+      ],
+      "sourceDomain": "coupang.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.coupang.mobile.eats",
+      "displayName": "쿠팡 (com.coupang.mobile.eats)",
+      "tier": "trusted",
+      "category": "shopping",
+      "certSha256": [
+        "B2:9F:DC:6C:3B:01:6D:55:2F:EB:E5:07:B8:8A:DD:89:53:16:30:5C:8B:2D:4F:23:F6:19:75:3B:1E:DE:74:E7"
+      ],
+      "sourceDomain": "coupang.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.coupang.mobile.lightspeed",
+      "displayName": "쿠팡 (com.coupang.mobile.lightspeed)",
+      "tier": "trusted",
+      "category": "shopping",
+      "certSha256": [
+        "B2:9F:DC:6C:3B:01:6D:55:2F:EB:E5:07:B8:8A:DD:89:53:16:30:5C:8B:2D:4F:23:F6:19:75:3B:1E:DE:74:E7"
+      ],
+      "sourceDomain": "coupang.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.coupang.rlux",
+      "displayName": "쿠팡 (com.coupang.rlux)",
+      "tier": "trusted",
+      "category": "shopping",
+      "certSha256": [
+        "B2:9F:DC:6C:3B:01:6D:55:2F:EB:E5:07:B8:8A:DD:89:53:16:30:5C:8B:2D:4F:23:F6:19:75:3B:1E:DE:74:E7"
+      ],
+      "sourceDomain": "coupang.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.google.android.apps.automotive.youtube",
+      "displayName": "유튜브 (com.google.android.apps.automotive.youtube)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "AA:AB:5F:1B:60:B7:5C:78:BC:42:56:7F:CA:48:1A:A4:AE:10:01:6C:35:D3:C5:B0:C1:37:3B:64:79:B8:CD:74"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.google.android.apps.youtube.producer",
+      "displayName": "유튜브 (com.google.android.apps.youtube.producer)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "5F:AE:AB:91:98:73:0E:9E:F1:F2:31:2F:74:2D:66:09:56:32:BF:FA:7C:C7:4F:5D:5C:82:80:CB:0B:18:4E:9D"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.google.android.apps.youtube.xr",
+      "displayName": "유튜브 (com.google.android.apps.youtube.xr)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "23:46:4A:CE:7F:67:41:FC:0C:2E:56:E2:A6:9F:6E:1E:C8:18:64:03:F1:BA:BD:85:B2:CB:EC:A6:41:AE:FE:CC"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.google.android.youtube",
+      "displayName": "유튜브 (com.google.android.youtube)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "3D:7A:12:23:01:9A:A3:9D:9E:A0:E3:43:6A:B7:C0:89:6B:FB:4F:B6:79:F4:DE:5F:E7:C2:3F:32:6C:8F:99:4A",
+        "5A:AD:2B:EE:6D:B9:5D:17:E0:5A:08:D7:D1:E6:4C:10:A1:51:18:79:15:44:83:91:6B:6A:E6:C7:FD:9C:B0:C6",
+        "7F:D2:CE:A3:0C:3A:60:22:EB:29:41:9C:E8:F6:F9:2C:E8:A4:BD:35:B0:CC:87:9E:D3:CC:A6:CB:F5:E9:99:2D"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.google.android.youtube.tv",
+      "displayName": "유튜브 (com.google.android.youtube.tv)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "21:19:9D:11:2C:EC:E4:28:C8:2C:B0:DF:22:1D:A2:4F:F8:67:4C:7A:98:2A:83:A1:7A:97:0E:EC:43:30:5B:4A"
+      ],
+      "sourceDomain": "youtube.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.kakao.talk",
+      "displayName": "카카오 (com.kakao.talk)",
+      "tier": "trusted",
+      "category": "messenger",
+      "certSha256": [
+        "2B:06:CC:3D:47:78:2D:7C:49:7C:07:F1:7C:B5:F8:59:CD:6B:BC:B6:68:29:F3:E6:7B:96:B7:A4:48:20:D2:CE",
+        "7E:E7:78:79:CC:5B:62:35:5F:BB:06:19:E9:C1:B2:72:7B:9A:98:40:6B:3F:B3:34:31:D3:E6:54:4C:CA:C7:63"
+      ],
+      "sourceDomain": "kakao.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.kbstar.kbbank",
+      "displayName": "KB국민은행 (com.kbstar.kbbank)",
+      "tier": "trusted",
+      "category": "banking",
+      "certSha256": [
+        "2D:6B:02:18:82:B2:FA:8C:92:32:E2:F0:FF:4E:F3:89:87:C5:9D:42:6C:58:02:1F:59:ED:E7:20:B8:3E:10:32",
+        "7B:E2:ED:BB:BD:4E:2C:DF:74:15:09:9C:FA:FE:5E:8F:DF:24:8F:A7:1B:44:F7:E0:0A:37:94:B0:1F:88:EA:FD",
+        "CF:A3:32:EF:C8:79:EC:2F:92:C9:76:D3:7D:80:8D:40:56:27:0C:F9:84:B1:6E:08:48:18:70:62:5A:8B:16:97"
+      ],
+      "sourceDomain": "kbstar.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.clova.minute",
+      "displayName": "네이버 (com.naver.clova.minute)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.clova.minute.beta",
+      "displayName": "네이버 (com.naver.clova.minute.beta)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.clova.minute.dev",
+      "displayName": "네이버 (com.naver.clova.minute.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.clova.minute.stage",
+      "displayName": "네이버 (com.naver.clova.minute.stage)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.labs.translator",
+      "displayName": "네이버 (com.naver.labs.translator)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.labs.translator.debug",
+      "displayName": "네이버 (com.naver.labs.translator.debug)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.shopping.biztalk",
+      "displayName": "네이버 (com.naver.shopping.biztalk)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.shopping.biztalk.alpha",
+      "displayName": "네이버 (com.naver.shopping.biztalk.alpha)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.smartplace",
+      "displayName": "네이버 (com.naver.smartplace)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.smartplace.dev",
+      "displayName": "네이버 (com.naver.smartplace.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.smartplace.inhouse",
+      "displayName": "네이버 (com.naver.smartplace.inhouse)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.smartplace.staging",
+      "displayName": "네이버 (com.naver.smartplace.staging)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.whale",
+      "displayName": "네이버 (com.naver.whale)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naver.whale.dev",
+      "displayName": "네이버 (com.naver.whale.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.android.selective",
+      "displayName": "네이버 (com.navercorp.android.selective)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.android.smartboard",
+      "displayName": "네이버 (com.navercorp.android.smartboard)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.businessmall",
+      "displayName": "네이버 (com.navercorp.businessmall)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.businessmall.debug",
+      "displayName": "네이버 (com.navercorp.businessmall.debug)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.businessmall.developer",
+      "displayName": "네이버 (com.navercorp.businessmall.developer)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.game.android.community",
+      "displayName": "네이버 (com.navercorp.game.android.community)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.navershopping",
+      "displayName": "네이버 (com.navercorp.navershopping)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.navershopping.internal",
+      "displayName": "네이버 (com.navercorp.navershopping.internal)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.ncp.sell",
+      "displayName": "네이버 (com.navercorp.ncp.sell)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.navercorp.nid.sample",
+      "displayName": "네이버 (com.navercorp.nid.sample)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.naverfin.payapp",
+      "displayName": "네이버 (com.naverfin.payapp)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "89:66:5E:8D:DB:5A:9B:27:0C:52:7F:DE:A9:0D:2A:70:71:AF:FA:66:24:C3:CD:34:1F:14:4D:15:C4:F4:96:47"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.blog",
+      "displayName": "네이버 (com.nhn.android.blog)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.blog.dev",
+      "displayName": "네이버 (com.nhn.android.blog.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.blog.stage",
+      "displayName": "네이버 (com.nhn.android.blog.stage)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.calendar",
+      "displayName": "네이버 (com.nhn.android.calendar)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.calendar.alpha",
+      "displayName": "네이버 (com.nhn.android.calendar.alpha)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.calendar.stage",
+      "displayName": "네이버 (com.nhn.android.calendar.stage)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.kin",
+      "displayName": "네이버 (com.nhn.android.kin)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.kin.qa",
+      "displayName": "네이버 (com.nhn.android.kin.qa)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.mail",
+      "displayName": "네이버 (com.nhn.android.mail)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.moneybook",
+      "displayName": "네이버 (com.nhn.android.moneybook)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.navercafe",
+      "displayName": "네이버 (com.nhn.android.navercafe)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.navercafe.dev",
+      "displayName": "네이버 (com.nhn.android.navercafe.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.navercafe.stage",
+      "displayName": "네이버 (com.nhn.android.navercafe.stage)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.naverdic",
+      "displayName": "네이버 (com.nhn.android.naverdic)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.naverdic.debug",
+      "displayName": "네이버 (com.nhn.android.naverdic.debug)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.naverdic.stg",
+      "displayName": "네이버 (com.nhn.android.naverdic.stg)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.navermemo",
+      "displayName": "네이버 (com.nhn.android.navermemo)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.navermemo.dev",
+      "displayName": "네이버 (com.nhn.android.navermemo.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "4A:0D:78:2B:EA:78:9E:FC:8A:CC:3A:C7:B7:27:41:F0:AE:75:33:F3:78:2A:C6:1D:76:6D:BF:1C:54:4E:89:E2"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.naverplayer",
+      "displayName": "네이버 (com.nhn.android.naverplayer)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nbooks",
+      "displayName": "네이버 (com.nhn.android.nbooks)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "98:DB:42:B6:4C:7F:37:8A:30:5D:2E:C0:7C:AF:AF:9E:72:B1:79:C5:6A:DE:F4:C2:08:7C:75:C3:69:52:E3:4D"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nbooks.dev",
+      "displayName": "네이버 (com.nhn.android.nbooks.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "DA:05:A5:5D:B5:21:19:E1:1E:38:45:46:4F:0B:A2:1D:43:B1:66:3E:6C:73:D5:DE:9F:F9:F9:7C:9F:F1:72:72"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nbooks.full",
+      "displayName": "네이버 (com.nhn.android.nbooks.full)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "98:DB:42:B6:4C:7F:37:8A:30:5D:2E:C0:7C:AF:AF:9E:72:B1:79:C5:6A:DE:F4:C2:08:7C:75:C3:69:52:E3:4D"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nbooks.full.dev",
+      "displayName": "네이버 (com.nhn.android.nbooks.full.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "DA:05:A5:5D:B5:21:19:E1:1E:38:45:46:4F:0B:A2:1D:43:B1:66:3E:6C:73:D5:DE:9F:F9:F9:7C:9F:F1:72:72"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.ndrive",
+      "displayName": "네이버 (com.nhn.android.ndrive)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.ndrive.alpha",
+      "displayName": "네이버 (com.nhn.android.ndrive.alpha)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.ndrive.stage",
+      "displayName": "네이버 (com.nhn.android.ndrive.stage)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nmap",
+      "displayName": "네이버 (com.nhn.android.nmap)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nmap.dev",
+      "displayName": "네이버 (com.nhn.android.nmap.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nmap.mini",
+      "displayName": "네이버 (com.nhn.android.nmap.mini)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.nmap.test",
+      "displayName": "네이버 (com.nhn.android.nmap.test)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.search",
+      "displayName": "네이버 (com.nhn.android.search)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.webtoon",
+      "displayName": "네이버 (com.nhn.android.webtoon)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "4F:1A:D5:0C:1F:3E:F5:D0:DA:93:B2:51:63:83:4A:AB:6B:04:19:8A:FF:42:DF:66:2A:E0:E3:D7:F1:63:6B:E1"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.nhn.android.webtoon.dev",
+      "displayName": "네이버 (com.nhn.android.webtoon.dev)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB",
+        "4F:1A:D5:0C:1F:3E:F5:D0:DA:93:B2:51:63:83:4A:AB:6B:04:19:8A:FF:42:DF:66:2A:E0:E3:D7:F1:63:6B:E1"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.towneers.www",
+      "displayName": "당근 (com.towneers.www)",
+      "tier": "trusted",
+      "category": "shopping",
+      "certSha256": [
+        "7F:12:61:CD:43:4E:5A:E1:70:6F:D3:FE:B4:76:2D:B3:46:A2:0C:8C:DA:F5:C0:FC:E4:9A:91:F6:1D:D3:E6:8D"
+      ],
+      "sourceDomain": "daangn.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.webtoonscorp.cutsmake",
+      "displayName": "네이버 (com.webtoonscorp.cutsmake)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.webtoonscorp.cutsmake.ent",
+      "displayName": "네이버 (com.webtoonscorp.cutsmake.ent)",
+      "tier": "trusted",
+      "category": "portal",
+      "certSha256": [
+        "0B:8B:85:23:BB:4A:EF:FA:34:6E:4B:DD:4F:BF:7D:19:34:50:56:9A:A1:4A:AA:D4:AD:FD:94:A3:F7:B2:27:BB"
+      ],
+      "sourceDomain": "naver.com",
+      "riskTags": [],
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.teamviewer.quicksupport.market",
+      "displayName": "TeamViewer QuickSupport",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "보이스피싱 원격제어에 가장 빈번히 악용되는 앱",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.teamviewer.teamviewer.market.mobile",
+      "displayName": "TeamViewer Remote Control",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "원격제어 앱",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.anydesk.anydeskandroid",
+      "displayName": "AnyDesk Remote Desktop",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "보이스피싱 원격제어에 빈번히 악용되는 앱",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.rsupport.mvagent",
+      "displayName": "알서포트 모바일지원 (RemoteCall)",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "보이스피싱 원격제어에 악용 사례 다수",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.rsupport.rs.activity.rsupport.aas2",
+      "displayName": "알서포트 원격지원",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "원격제어 앱",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.carriez.flutter_hbb",
+      "displayName": "RustDesk",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "오픈소스 원격제어 앱 (피싱 악용 가능)",
+      "verifiedAt": "2026-11-27"
+    },
+    {
+      "packageName": "com.sand.airdroid",
+      "displayName": "AirDroid",
+      "tier": "blocked",
+      "category": "remote_control",
+      "certSha256": [],
+      "riskTags": [
+        "remote_control",
+        "phishing_high_risk"
+      ],
+      "reason": "기기 원격제어 및 화면 미러링 앱",
+      "verifiedAt": "2026-11-27"
+    }
+  ],
+  "sensitiveRules": [
+    {
+      "id": "samsung_auto_blocker",
+      "vendor": "samsung",
+      "packageNames": [
+        "com.android.settings",
+        "com.samsung.android.lool"
+      ],
+      "matchKeywords": [
+        "보안 위험 자동 차단",
+        "Auto Blocker"
+      ],
+      "action": "require_approval"
+    },
+    {
+      "id": "accessibility_settings",
+      "vendor": "all",
+      "packageNames": [
+        "com.android.settings"
+      ],
+      "matchKeywords": [
+        "접근성",
+        "설치된 앱",
+        "Accessibility"
+      ],
+      "action": "require_approval"
+    },
+    {
+      "id": "device_admin_settings",
+      "vendor": "all",
+      "packageNames": [
+        "com.android.settings"
+      ],
+      "matchKeywords": [
+        "기기 관리자",
+        "디바이스 관리자",
+        "Device admin"
+      ],
+      "action": "require_approval"
+    },
+    {
+      "id": "unknown_sources_settings",
+      "vendor": "all",
+      "packageNames": [
+        "com.android.settings"
+      ],
+      "matchKeywords": [
+        "출처를 알 수 없는 앱",
+        "Install unknown apps"
+      ],
+      "action": "require_approval"
+    },
+    {
+      "id": "apk_installer",
+      "vendor": "all",
+      "packageNames": [
+        "com.google.android.packageinstaller",
+        "com.android.packageinstaller",
+        "com.samsung.android.packageinstaller"
+      ],
+      "matchKeywords": [
+        "설치",
+        "Install"
+      ],
+      "action": "require_approval"
+    }
+  ]
+}

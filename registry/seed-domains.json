@@ -1,0 +1,56 @@
+{
+  "trustedDomains": [
+    { "domain": "kakao.com", "label": "카카오", "category": "messenger" },
+    { "domain": "kakaobank.com", "label": "카카오뱅크", "category": "banking" },
+    { "domain": "naver.com", "label": "네이버", "category": "portal" },
+    { "domain": "toss.im", "label": "토스", "category": "finance" },
+    { "domain": "coupang.com", "label": "쿠팡", "category": "shopping" },
+    { "domain": "daangn.com", "label": "당근", "category": "shopping" },
+    { "domain": "baemin.com", "label": "배달의민족", "category": "shopping" },
+    { "domain": "kbstar.com", "label": "KB국민은행", "category": "banking" },
+    { "domain": "shinhan.com", "label": "신한은행", "category": "banking" },
+    { "domain": "hanabank.com", "label": "하나은행", "category": "banking" },
+    { "domain": "wooribank.com", "label": "우리은행", "category": "banking" },
+    { "domain": "nonghyup.com", "label": "NH농협", "category": "banking" },
+    { "domain": "gov.kr", "label": "정부24", "category": "government" },
+    { "domain": "letskorail.com", "label": "코레일", "category": "transport" },
+    { "domain": "youtube.com", "label": "유튜브", "category": "portal" }
+  ],
+  "blockedRemoteControlApps": [
+    {
+      "packageName": "com.teamviewer.quicksupport.market",
+      "displayName": "TeamViewer QuickSupport",
+      "reason": "보이스피싱 원격제어에 가장 빈번히 악용되는 앱"
+    },
+    {
+      "packageName": "com.teamviewer.teamviewer.market.mobile",
+      "displayName": "TeamViewer Remote Control",
+      "reason": "원격제어 앱"
+    },
+    {
+      "packageName": "com.anydesk.anydeskandroid",
+      "displayName": "AnyDesk Remote Desktop",
+      "reason": "보이스피싱 원격제어에 빈번히 악용되는 앱"
+    },
+    {
+      "packageName": "com.rsupport.mvagent",
+      "displayName": "알서포트 모바일지원 (RemoteCall)",
+      "reason": "보이스피싱 원격제어에 악용 사례 다수"
+    },
+    {
+      "packageName": "com.rsupport.rs.activity.rsupport.aas2",
+      "displayName": "알서포트 원격지원",
+      "reason": "원격제어 앱"
+    },
+    {
+      "packageName": "com.carriez.flutter_hbb",
+      "displayName": "RustDesk",
+      "reason": "오픈소스 원격제어 앱 (피싱 악용 가능)"
+    },
+    {
+      "packageName": "com.sand.airdroid",
+      "displayName": "AirDroid",
+      "reason": "기기 원격제어 및 화면 미러링 앱"
+    }
+  ]
+}
